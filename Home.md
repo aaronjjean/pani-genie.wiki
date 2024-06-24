@@ -1,4 +1,8 @@
 # Welcome to the pani-genie wiki!
+# About Pani-Genie
+
+Pani-Genie is an innovative chatbot application designed to provide users with detailed information and assistance related to water management, rural development, and various government schemes. Leveraging advanced AI technologies, Pani-Genie integrates OpenAI's GPT-3 for natural language processing and Pinecone for vector database management to offer accurate and relevant information. The chatbot is built to support students, scholars, and experts in accessing a vast repository of articles and data, making it a valuable resource for educational and professional purposes.
+
 1. **Download VS Code**
    - [Download VS Code](https://code.visualstudio.com/Download)
    - Open the setup
