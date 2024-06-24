@@ -25,18 +25,18 @@
    - Launch Ubuntu and set a username and password
 
    ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver.png)
-   ![Enable WSL](/setup_remoteserver1.png)
-   ![Enable WSL](/setup_remoteserver2.png)
-   ![Enable WSL](/setup_remoteserver3.png)
-   ![Enable WSL](/setup_remoteserver4.png)
-   ![Enable WSL](/setup_remoteserver5.png)
+   ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver1.png)
+   ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver2.png)
+   ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver3.png)
+   ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver4.png)
+   ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver5.png)
    
 
 5. **Connect to the Distro**
    - You should see `WSL: Ubuntu`
    - Go to the `/mnt` directory to access files on Windows
 
-   ![Connect to Distro](/setup_remoteserver5.png)
+   ![Connect to Distro](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver5.png)
 
 ## Setting Up the Backend
 
@@ -44,20 +44,20 @@
    - Select the file location in the remote server
    - Use `Ctrl + ` to open the terminal
 
-   ![Open Folder](/backend_setup1.png)
+   ![Open Folder](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup1.png)
 
 2. **Download Docker**
    - [Download Docker](https://www.docker.com/get-started/)
    - Install using the installer
    - Continue without signing in and restart if the engine stopped
    - Make sure the Docker engine is running and restart if needed
-   ![Download Docker](/backend_setup2.png)
+   ![Download Docker](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup2.png)
    
 
 3. **Install the `make` Command**
    - Install `make` using the appropriate command for your environment
 
-   ![Install Make](/backend_setup4_make.png)
+   ![Install Make](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup4_make.png)
    
    
 
@@ -66,8 +66,8 @@
    - The `make` command will initiate the required installations
    - Once all dependencies are installed and containers are started, run the `make down` command to stop all containers
 
-   ![Run Docer](/backend_setup3.png)
-   ![Install Make](/backend_setup4_make2.png)
+   ![Run Docker](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup3.png)
+   ![Install Make](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup4_make2.png)
 
 5. **Set Environment Variables**
    - In the `ayushma/.envs/.local/django` file, append the following:
@@ -84,13 +84,13 @@
        - Login to [OpenAI API](https://login-openai-api)
        - Go to the API-Keys section and create a new key
        - Save it to a notepad
-       ![Set OPENAI](/backend_setup5_apikeys.png)
-       ![Set OPENAI](/backend_setup5_apikeys2.png)
+       ![Set OPENAI](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup5_apikeys.png)
+       ![Set OPENAI](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup5_apikeys2.png)
      - Login to [Pinecone](https://pinecone-login)
        - Go to the API-keys section and copy the default key
        - Set the environment variable
      - Store these keys in the variable and set the Pinecone index and environment according to the index available in the Pinecone page
-     ![Set OPENAI](/backend_setup5_apikeys3.png)
+     ![Set OPENAI](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup5_apikeys3.png)
    - Run the `make up` command
 
    
@@ -111,7 +111,7 @@
      ```
    - If issues arise, try changing the execution policy from Restricted
 
-   ![Install Yarn](/backend_setup6_yarn.png)
+   ![Install Yarn](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup6_yarn.png)
 
 ## Adding a Superuser
 
@@ -122,7 +122,7 @@
      ```
    - This accesses the entrypoint file where you can add the superuser
 
-   ![Access Entrypoint](/backend_setup7_superser.png)
+   ![Access Entrypoint](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup7_superser.png)
 
 2. **Create the Superuser**
    - Run the command:
