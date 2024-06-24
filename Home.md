@@ -29,7 +29,6 @@ Pani-Genie is an innovative chatbot application designed to provide the users of
    - Launch Ubuntu and set a username and password
 
    ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver.png)
-   ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver1.png)
    ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver2.png)
    ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver3.png)
    ![Enable WSL](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/setup_remoteserver4.png)
