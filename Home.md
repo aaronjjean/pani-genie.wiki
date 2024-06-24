@@ -140,7 +140,7 @@ Pani-Genie is an innovative chatbot application designed to provide the users of
    - Add a new project with a prompt
    - Fill in all required details
 
-   ![Add New Project](/backend_setup8_project.png)
+   ![Add New Project](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup7_superser.png)
 
 4. **Set the Project as Default**
    - Select the "is default" option
@@ -150,10 +150,9 @@ Pani-Genie is an innovative chatbot application designed to provide the users of
 
 1. **Go to `localhost:3000` for Login**
    - Login with the credentials:
-     - Email: `arghyam@arghyam.org`
-     - Password: `arghyam`
-
-   ![Login Page](path/to/images/LoginPage.png)
+     - Email: `test@arghyam.org`
+     - Password: `Test@2024`
+   - Login instructions:[here](https://scribehow.com/shared/Guide_to_access_and_test_Pani-Genie__LdGDa97YSXWR3f_WApLA_g)
 
 2. **Setup a Local Server (if needed)**
    - Change the URL from `localhost:8000` to `https://ipv4address:8000` in the backend and frontend
