@@ -92,7 +92,8 @@ Pani-Genie is an innovative chatbot application based on the [Ayushma](https://g
        - Go to the API-keys section and copy the default key
        - Set the environment variable
      - Store these keys in the variable and set the Pinecone index and environment according to the index available in the Pinecone page
-     ![Set OPENAI](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup5_apikeys3.png)
+     
+       ![Set OPENAI](https://github.com/aaronjjean/pani-genie/blob/dfc643b10f40ce1a01b64dfa92c5f0aa63d380a9/backend_setup5_apikeys3.png)
    - Run the `make up` command
 
    
